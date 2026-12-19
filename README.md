@@ -2,6 +2,8 @@
 
 A browser-based country guessing game. Choose a continent, explore the globe, and guess the highlighted country.
 
+![Karshvar globe with the United Kingdom highlighted in gold](public/social/karshvar-en.png)
+
 ## Run locally
 
 ```sh
